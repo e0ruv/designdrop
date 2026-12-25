@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="DesignDrop">
+  <rect width="64" height="64" rx="16" fill="#111111"/>
+  <path d="M32 13.5c0 0 14.2 15.8 14.2 25a14.2 14.2 0 0 1-28.4 0c0-9.2 14.2-25 14.2-25z" fill="#ffffff"/>
+  <circle cx="27.2" cy="38.6" r="3.2" fill="#111111"/>
+</svg>

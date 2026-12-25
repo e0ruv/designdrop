@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light">
+<meta name="theme-color" content="#ffffff">
+<title>DesignDrop — 무료 디자인 리소스 모음</title>
+<meta name="description" content="상업적 이용 가능 여부와 라이선스를 직접 확인한 무료 폰트, 목업·3D, 아이콘·SVG, 사진·텍스처, 컬러·디자인 툴을 한곳에 모은 깔끔한 디자인 리소스 디렉터리.">
+<link rel="canonical" href="https://e0ruv.github.io/designdrop/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="DesignDrop">
+<meta property="og:locale" content="ko_KR">
+<meta property="og:title" content="DesignDrop — 무료 디자인 리소스 모음">
+<meta property="og:description" content="상업적 이용 가능 여부와 라이선스를 직접 확인한 무료 폰트, 목업·3D, 아이콘·SVG, 사진·텍스처, 컬러·디자인 툴을 한곳에 모았어요.">
+<meta property="og:url" content="https://e0ruv.github.io/designdrop/">
+<meta property="og:image" content="https://e0ruv.github.io/designdrop/icons/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="DesignDrop — 무료 디자인 리소스 모음">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="DesignDrop — 무료 디자인 리소스 모음">
+<meta name="twitter:description" content="상업적 이용 가능 여부와 라이선스를 직접 확인한 무료 디자인 리소스를 한곳에 모았어요.">
+<meta name="twitter:image" content="https://e0ruv.github.io/designdrop/icons/og-image.png">
+<link rel="icon" type="image/svg+xml" href="icons/favicon.svg">
+<link rel="icon" type="image/png" sizes="32x32" href="icons/icon-32.png">
+<link rel="apple-touch-icon" sizes="180x180" href="icons/apple-touch-icon.png">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="stylesheet" href="css/style.css?v=1">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "DesignDrop",
+  "url": "https://e0ruv.github.io/designdrop/",
+  "description": "라이선스를 직접 확인한 무료 디자인 리소스 디렉터리",
+  "inLanguage": "ko"
+}
+</script>
+</head>
+<body>
+<a class="skip-link" href="#resources">리소스 목록으로 건너뛰기</a>
+
+<svg class="sprite" aria-hidden="true" focusable="false" width="0" height="0">
+  <defs>
+    <symbol id="i-search" viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="M16.5 16.5 21 21"/></symbol>
+    <symbol id="i-x" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6 6 18"/></symbol>
+    <symbol id="i-bookmark" viewBox="0 0 24 24"><path d="M6.5 4.5h11a1 1 0 0 1 1 1v14l-6.5-4-6.5 4v-14a1 1 0 0 1 1-1z"/></symbol>
+    <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M7 17 17 7M9 7h8v8"/></symbol>
+    <symbol id="i-reset" viewBox="0 0 24 24"><path d="M20 11.5A8 8 0 1 0 12 20a8 8 0 0 0 6.4-3.2M20 4.5v6h-6"/></symbol>
+  </defs>
+</svg>
+
+<header class="site-header">
+  <div class="header-inner">
+    <a class="brand" href="./" aria-label="DesignDrop 홈">
+      <span class="brand-mark" aria-hidden="true">
+        <svg viewBox="0 0 64 64" width="28" height="28"><rect width="64" height="64" rx="16" fill="#111111"/><path d="M32 14c0 0 14 15.5 14 24.5a14 14 0 0 1-28 0C18 29.5 32 14 32 14z" fill="#ffffff"/></svg>
+      </span>
+      <span class="brand-name">DesignDrop</span>
+    </a>
+    <nav class="header-nav" aria-label="페이지 안내">
+      <a href="#resources">리소스</a>
+      <a href="#about">소개</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="hero-inner">
+      <h1 id="heroTitle">디자인에 바로 쓰는<br>무료 리소스만 골랐습니다.</h1>
+      <p class="hero-sub">폰트부터 목업, 아이콘, 텍스처, 컬러 툴까지. 상업적으로 쓸 수 있는지 하나하나 확인한 디자인 리소스를 모았어요.</p>
+
+      <div class="search" role="search">
+        <svg class="search-icon" aria-hidden="true"><use href="#i-search"/></svg>
+        <input id="searchInput" type="search" inputmode="search" enterkeyhint="search" autocomplete="off" spellcheck="false" placeholder="이름, 태그, 설명으로 검색" aria-label="리소스 검색">
+        <kbd class="search-kbd" aria-hidden="true">/</kbd>
+        <button id="searchClear" class="search-clear" type="button" aria-label="검색어 지우기" hidden>
+          <svg aria-hidden="true"><use href="#i-x"/></svg>
+        </button>
+      </div>
+
+      <p class="hero-stats" id="heroStats">리소스 불러오는 중…</p>
+    </div>
+  </section>
+
+  <section class="filters" aria-label="리소스 필터">
+    <div class="filters-inner">
+      <div class="pills pills-cat" id="categoryPills" role="group" aria-label="카테고리 필터"></div>
+      <div class="filter-row">
+        <div class="filter-group">
+          <span class="filter-label">라이선스</span>
+          <div class="pills pills-lic" id="licensePills" role="group" aria-label="라이선스 필터"></div>
+        </div>
+        <button id="bookmarkToggle" class="pill pill-bookmark" type="button" aria-pressed="false">
+          <svg aria-hidden="true"><use href="#i-bookmark"/></svg>
+          <span>북마크만 보기</span>
+          <span class="pill-count" id="bookmarkCount">0</span>
+        </button>
+      </div>
+    </div>
+  </section>
+
+  <section class="catalog" id="resources" aria-labelledby="resultSummary">
+    <div class="catalog-head">
+      <p class="result-summary" id="resultSummary" aria-live="polite">리소스를 불러오는 중…</p>
+    </div>
+    <div class="grid" id="grid"></div>
+    <div class="empty" id="empty" hidden>
+      <p class="empty-title" id="emptyTitle">조건에 맞는 리소스가 없어요.</p>
+      <p class="empty-desc" id="emptyDesc">검색어를 지우거나 다른 필터를 골라 보세요.</p>
+      <button class="pill pill-reset" id="resetFilters" type="button">
+        <svg aria-hidden="true"><use href="#i-reset"/></svg>
+        <span>필터 초기화</span>
+      </button>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer" id="about">
+  <div class="footer-inner">
+    <div class="footer-about">
+      <p class="footer-brand">DesignDrop</p>
+      <p class="footer-desc">직접 확인한 무료 디자인 리소스 큐레이션. 라이선스 조건은 바뀔 수 있으니 실제로 쓰기 전에 각 사이트에서 한 번 더 확인하세요.</p>
+    </div>
+    <div class="footer-status">
+      <p class="footer-meta" id="footerMeta">마지막 업데이트: — · —개 리소스</p>
+      <p class="footer-note" id="footerNote"></p>
+    </div>
+  </div>
+</footer>
+
+<script src="js/app.js?v=1" defer></script>
+</body>
+</html>
